@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Estado cuando la tecla está presionada -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#B71C1C"/> <!-- Rojo oscuro para estado presionado -->
+            <corners android:radius="5dp"/>
+        </shape>
+    </item>
+    <!-- Estado normal de la tecla -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#D32F2F"/> <!-- Rojo para estado normal -->
+            <corners android:radius="5dp"/>
+        </shape>
+    </item>
+</selector>
+
